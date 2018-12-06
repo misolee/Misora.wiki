@@ -25,7 +25,7 @@
 | `name`        | string    | not null, indexed     |
 | `brand`       | string    | not null, indexed     |
 | `color`       | array    | not null    |
-| `size`        | integer   | not null, indexed     |
+| `size`        | string   | not null, indexed     |
 | `price`       | integer   | not null, indexed     |
 | `type`        | string    | not null, indexed     |
 | `details`     | text      | not null              |
