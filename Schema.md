@@ -24,8 +24,8 @@
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed     |
 | `brand`       | string    | not null, indexed     |
-| `color`       | array    | not null    |
-| `size`        | string   | not null, indexed     |
+| `color`       | array     | not null              |
+| `size`        | string    | not null              |
 | `price`       | integer   | not null, indexed     |
 | `type`        | string    | not null, indexed     |
 | `details`     | text      | not null              |
@@ -37,7 +37,6 @@
 
 * Index on `name`
 * Index on `brand`
-* Index on `size`
 * Index on `price`
 * Index on `type`
 
