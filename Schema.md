@@ -28,7 +28,9 @@
 | `size`        | string    | not null              |
 | `price`       | integer   | not null, indexed     |
 | `type`        | string    | not null, indexed     |
-| `details`     | text      | not null              |
+| `what_it_is`     | text      | not null              |
+| `what_it_does`     | text      | not null              |
+| `what_else_you_need_to_know`     | text      | not null              |
 | `how_to_use`  | text      | not null              |
 | `ingredients` | text      | not null              |
 | `image_url`   | string    | not null              |
