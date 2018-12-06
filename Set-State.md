@@ -58,7 +58,14 @@
     loading: true/false
   },
   session: {
-    
+    currentUser : {
+      id: 1,
+      email: "miso@gmail.com",
+      firstName: "Miso",
+      lastName: "Lee",
+      birthDate: "Aug/1/1991"
+    },
+    basketItemsId: [1, 2]
   },
   errors: {
     signIn: ["invalid username or password"]
