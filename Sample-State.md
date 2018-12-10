@@ -32,8 +32,7 @@
           "Use the tip of the applicator to line the lips as you would with a pencil.",
           "Turn it on its side and brush Tatauage onto your lips."
         ],
-        ingredients: "Water, Dimethicone, Octyldodecanol, Isododecane, Butylene Glycol, Alcohol.",
-        imageUrl: "sephora.com/img"
+        ingredients: "Water, Dimethicone, Octyldodecanol, Isododecane, Butylene Glycol, Alcohol."
       }
     },
     basketsItems: {
@@ -64,13 +63,7 @@
     loading: true/false
   },
   session: {
-    currentUser : {
-      id: 1,
-      email: "miso@gmail.com",
-      firstName: "Miso",
-      lastName: "Lee",
-      birthDate: "Aug/1/1991"
-    },
+    userId: 1,
     basketItemsId: [1, 2]
   },
   errors: {
