@@ -23,5 +23,8 @@
             * `ReviewsIndexItem`
       * `/product/:productId/reviews/new`
         * `ReviewForm`
+      * `/:brandName`
+        * `ProductsIndexFilteredByBrand`
+          * `ProductsIndexItem`
 
     * `Footer`
