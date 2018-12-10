@@ -9,7 +9,7 @@
 | `first_name`      | string    | not null                  |
 | `last_name`       | string    | not null                  |
 | `password_digest` | string    | not null                  |
-| `session-token `  | string    | not null, indexed         |
+| `session_token `  | string    | not null, indexed         |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
