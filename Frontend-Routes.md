@@ -1,7 +1,7 @@
 * `Root`
   * `App`
     * `NavBar`
-      ** `/`
+      * `/`
         * `Home`
       * `/login`
         * `SessionForm`
