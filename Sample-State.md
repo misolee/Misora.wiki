@@ -16,7 +16,6 @@
       1: {
         id: 1,
         name: "Tatouage Couture Liquid Matte Lip Stain",
-        brand: "YVES SAINT LAURENT",
         color: [
           "Rouge Tatouage - vibrant pink red",
           "Crazy Tangerine - electric orange",
@@ -25,6 +24,7 @@
         size: ".20 oz / 6 mL",
         price: 37.00,
         type: "Lip",
+        brandId: 1,
         whatItIs: "A lightweight lip stain with a revolutionary...",
         whatItDoes: "This formula gives lips matte tattoo-like...",
         whatElseYouNeedToKnow: "This product is an Allure Best of Beauty award winner.",
@@ -33,7 +33,7 @@
           "Turn it on its side and brush Tatauage onto your lips."
         ],
         ingredients: "Water, Dimethicone, Octyldodecanol, Isododecane, Butylene Glycol, Alcohol.",
-        image_url: "sephora.com/img"
+        imageUrl: "sephora.com/img"
       }
     },
     basketsItems: {
@@ -51,6 +51,12 @@
         title: "Good",
         body: "I recommend this product",
         rating: 5
+      }
+    },
+    brands: {
+      1: {
+        id: 1,
+        name: "YVES SAINT LAURENT"
       }
     }
   },
