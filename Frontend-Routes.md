@@ -7,10 +7,21 @@
         * `SessionForm`
       * `/signup`
         * `SessionForm`
+      * `/users/:userId`
+        * `Profile`
+      * `/baskets/:basketId`
+        * `BasketIndex`
+          * `BasketIndexItem`
+          
     * `Main`
       * `/products`
-        * `ProductIndex`
-          * `ProductIndexItem`
+        * `ProductsIndex`
+          * `ProductsIndexItem`
+      * `/product/:productId`
+        * `ProductShow`
+          * `ReviewsIndex`
+            * `ReviewsIndexItem`
+      * `/product/:productId/reviews/new`
+        * `ReviewForm`
+
     * `Footer`
-
-
