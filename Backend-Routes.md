@@ -22,3 +22,6 @@
   * `GET /api/products/:product_id/reviews/:id` - returns a review
   * `PATCH /api/products/:product_id/reviews/:id/edit` - edit a review
   * `DELETE /api/products/:product_id/reviews/:id` - delete a review
+
+### `Brand`
+  * `GET /api/brands/:brand_id` - returns all  products listed under this brand
