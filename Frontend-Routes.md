@@ -9,7 +9,7 @@
         * `SessionForm`
       * `/users/:userId`
         * `Profile`
-      * `/basket/`
+      * `/basket`
         * `BasketIndex`
           * `BasketIndexItem`
           
