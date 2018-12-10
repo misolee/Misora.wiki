@@ -29,7 +29,6 @@
 | `details`     | text      | not null              |
 | `how_to_use`  | text      | not null              |
 | `ingredients` | text      | not null              |
-| `image_url`   | string    | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
