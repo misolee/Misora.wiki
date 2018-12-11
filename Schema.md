@@ -29,6 +29,7 @@
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed     |
+| `color`       | string    | not null                  |
 | `size`        | integer   | not null, indexed     |
 | `price`       | integer   | not null, indexed     |
 | `type`        | string    | not null, indexed     |
