@@ -73,7 +73,8 @@
 | `title`       | string    | not null                       |
 | `body`        | text      | not null                       |
 | `rating`      | integer   | not null                       |
-| `recommend`   | boolean   | not null                  |
+| `recommend`   | boolean   | not null                       |
+| `helpful`     | boolean   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
