@@ -8,6 +8,13 @@
 | `email`           | string    | not null, indexed, unique |
 | `first_name`      | string    | not null                  |
 | `last_name`       | string    | not null                  |
+| `skin_tone`       | string    |                           |
+| `skin_type`       | string    |                           |
+| `hair_color`      | string    |                           |
+| `hair_type`       | string    |                           |
+| `eye_color`       | string    |                           |
+| `color_iq`        | integer   |                           |
+| `birthday`        | date      |                           |
 | `password_digest` | string    | not null                  |
 | `session_token `  | string    | not null, indexed         |
 | `created_at`      | datetime  | not null                  |
