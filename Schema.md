@@ -1,6 +1,6 @@
 # Database Schema
 
-# User
+# `User`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -23,7 +23,7 @@
 * Index on `email`, unique: true
 * Index on `session_token`, unique: true
 
-# Product
+# `Product`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -48,7 +48,7 @@
 * Index on `brand_id`
 * `brand_id` references Brand
 
-# Basket
+# `Basket`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -63,7 +63,7 @@
 * `user_id` references User
 * `product_id` references Product
 
-# Review
+# `Review`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -82,10 +82,12 @@
 * `user_id` references User
 * `product_id` references Product
 
-# Brand
+# `Brand`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key, unique          |
 | `name`        | string    | not null, indexed              |
+
+* Index on name
 
