@@ -22,3 +22,7 @@
 
 * Users can view all reviews for a product
 * Users can leave a review for a product
+
+### 6. Production README
+
+* Overview of key features of the website
