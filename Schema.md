@@ -31,7 +31,7 @@
 | `name`        | string    | not null, indexed     |
 | `color`       | string    | not null, indexed     |
 | `size`        | integer   | not null, indexed     |
-| `price`       | integer   | not null, indexed     |
+| `price`       | float   | not null, indexed     |
 | `type`        | string    | not null, indexed     |
 | `brand_id`    | integer   | not null, indexed     |
 | `details`     | text      | not null              |
