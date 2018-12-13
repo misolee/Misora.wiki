@@ -28,8 +28,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
-| `name`        | string    | not null, indexed     |
-| `color`       | string    | not null, indexed     |
+| `name`        | string    | not null, indexed, unique    |
+| `color`       | string    | not null, indexed    |
 | `size`        | integer   | not null, indexed     |
 | `price`       | float   | not null, indexed     |
 | `type`        | string    | not null, indexed     |
@@ -86,6 +86,6 @@
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
+| `id`          | integer   | not null, primary key, unique          |
 | `name`        | string    | not null, indexed              |
 
