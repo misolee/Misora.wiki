@@ -23,6 +23,10 @@
 * Users can view all reviews for a product
 * Users can leave a review for a product
 
-### 6. Production README
+### 6. Membership
+
+* Users can gain points
+
+### 7. Production README
 
 * Overview of key features of the website
