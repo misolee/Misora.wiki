@@ -88,7 +88,7 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key, unique          |
-| `name`        | string    | not null, indexed              |
+| `name`        | string    | not null, indexed, unique              |
 
 * Index on name
 
