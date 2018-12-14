@@ -44,7 +44,6 @@
 
 * Index on `name`
 * Index on `brand`
-* Index on `size`
 * Index on `price`
 * Index on `type`
 * Index on `brand_id`
