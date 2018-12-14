@@ -29,13 +29,15 @@
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed, unique    |
-| `color`       | string    | not null, indexed    |
-| `size`        | integer   | not null, indexed     |
+| `color`       | array    | not null    |
+| `size`        | string   | not null   |
 | `price`       | float   | not null, indexed     |
 | `type`        | string    | not null, indexed     |
 | `brand_id`    | integer   | not null, indexed     |
-| `details`     | text      | not null              |
-| `how_to_use`  | text      | not null              |
+| `what_it_is`  | text      | not null              |
+| `what_it_does`  | text      | not null              |
+| `what_else_you_need_to_know`  | text      | not null              |
+| `how_to_use`  | array      | not null              |
 | `ingredients` | text      | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
