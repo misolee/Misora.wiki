@@ -49,7 +49,7 @@
 * Index on `brand_id`
 * `brand_id` references Brand
 
-# `Basket`
+# `BasketItems`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
